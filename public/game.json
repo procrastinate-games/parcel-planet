@@ -1,29 +1,34 @@
 {
   "schemaVersion": 1,
-  "slug": "game-template",
-  "status": "draft",
-  "title": "Your game title",
-  "shortDescription": "A short invitation to play.",
-  "description": "Describe the player, goal, and main challenge in two or three sentences.",
+  "slug": "parcel-planet",
+  "status": "published",
+  "title": "Parcel Planet",
+  "seoTitle": "Parcel Planet – Free 3D Delivery Game",
+  "seoDescription": "Drive a tiny van around a toy planet, match parcel symbols and stop at six houses in two minutes. Play free with keyboard or touch.",
+  "mechanics": ["driving", "timing", "matching", "score-attack"],
+  "shortDescription": "Drive a tiny mail van around a toy planet. Can you deliver six parcels in two minutes?",
+  "description": "Take the short way around a tiny planet in a yellow mail van. Stop at a striped depot, then deliver the parcel to the house with the matching symbol. Land in the middle of the stop for bonus points and keep going after six deliveries to beat your best score.",
   "primaryCategory": "Casual",
-  "categories": [
-    "Casual"
-  ],
-  "dimension": "2D",
+  "categories": ["Casual", "Arcade"],
+  "dimension": "3D",
   "controls": [
-    "Describe keyboard controls.",
-    "Describe touch controls."
+    "Hold the left or right arrow key (or A or D) to drive. Release on the striped stop to load or deliver.",
+    "On a touchscreen, hold either arrow and lift your finger at the stop.",
+    "Press P or Escape to pause or resume. Press R to restart, or use the pause menu."
   ],
   "languages": "English, Russian",
-  "saveNote": "Describe what is saved locally.",
-  "coverAlt": "Describe the game cover.",
-  "accent": "lime",
+  "saveNote": "Your best score, language and sound preference are saved on this device.",
+  "coverAlt": "A yellow mail van carries a parcel past a striped depot and a pink house marked with a heart on a tiny green planet.",
+  "accent": "coral",
   "startQuery": "",
   "featured": false,
   "showSource": false,
-  "supportedDevices": [
-    "desktop",
-    "mobile"
+  "supportedDevices": ["desktop", "mobile"],
+  "useCustomDomain": true,
+  "cloudSaveKeys": [
+    "pg:parcel-planet:best",
+    "pg:parcel-planet:locale",
+    "pg:parcel-planet:muted"
   ],
-  "useCustomDomain": true
+  "lastModified": "2026-12-27"
 }

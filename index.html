@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no"
+    />
+    <title>Parcel Planet</title>
+    <link rel="icon" href="data:," />
+  </head>
+  <body>
+    <main id="app">
+      <div id="tools">
+        <button id="audio"></button>
+        <button id="lang" aria-label="Language / Язык" aria-expanded="false">
+          <svg viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="10" />
+            <ellipse cx="12" cy="12" rx="4" ry="10" />
+            <path d="M2 12h20" /></svg
+          ><span></span>
+        </button>
+        <button id="pause" hidden>
+          <svg viewBox="0 0 24 24">
+            <path stroke-width="5" d="M7 5v14M17 5v14" />
+          </svg>
+        </button>
+        <div id="choices" hidden>
+          <button id="en">English</button><button id="ru">Русский</button>
+        </div>
+      </div>
+      <section id="menu">
+        <div id="brand">
+          <h1></h1>
+          <strong id="goal"></strong>
+        </div>
+        <div class="bottom">
+          <button id="start" class="primary"></button>
+          <p id="guide"></p>
+        </div>
+        <small id="version"></small>
+      </section>
+      <section id="play" hidden>
+        <div id="stats">
+          <b id="timer"></b><b id="count"></b><b id="score"></b>
+        </div>
+        <div id="target">
+          <span id="icon"></span><span id="mission"></span
+          ><span id="dir"></span>
+        </div>
+        <div id="burst" aria-hidden="true"></div>
+        <div id="toast" aria-live="polite"></div>
+        <div id="drive">
+          <button id="left">←</button>
+          <div id="help"></div>
+          <button id="right">→</button>
+        </div>
+      </section>
+      <section id="break" hidden>
+        <h2></h2>
+        <p id="record"></p>
+        <button id="resume" class="primary"></button
+        ><button id="restart"></button>
+      </section>
+    </main>
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>

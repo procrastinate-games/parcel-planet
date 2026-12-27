@@ -1,8 +1,8 @@
 {
   "schema": "game-ai-usage/report@2",
-  "report_id": "23bf42aa-fc12-4c09-8cd6-6d3d7749af70",
-  "repo": "procrastinate-games/game-template",
-  "date": "2026-11-18",
+  "report_id": "63e86561-517a-4ac0-9723-ae931a88d6fb",
+  "repo": "procrastinate-games/parcel-planet",
+  "date": "2026-12-27",
   "accuracy": "unknown",
   "models": [
     {
